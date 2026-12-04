@@ -43,5 +43,6 @@ _#Atividadde_Ice_Cream
 
 
 
+
 #Atividade-Ice-Cream-II
 <img width="790" height="490" alt="Relação entre Temperatura e Receita" src="https://github.com/user-attachments/assets/17be483c-fc95-47b9-80eb-ad7820bfbbbc" />
