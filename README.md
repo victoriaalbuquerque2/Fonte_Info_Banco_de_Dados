@@ -58,11 +58,22 @@ Atividade PIM
 Nessa atividade foi realizada a coleta de dados PIM,  e em seguida foi feito a divisão de dia, mês e ano com ajuda de fórmulas. Após essa etapa também foi feita a montagem desses dados 2 tabelas 
 
 
-<img width="1357" height="715" alt="Captura de tela 2026-12-04 193420" src="https://github.com/user-attachments/assets/073e4bb3-3b8c-4934-845c-f7fbc1bf9102" />
+
+POWER BI
+Atividade feita com três visualizações diferentes para analisar os dados colhidos da Pesquisa Industrial Mensal - Produção Física (PIM-PF), após eles serem tratados. 
+<img width="1330" height="738" alt="Captura de tela 2026-12-04 202957" src="https://github.com/user-attachments/assets/ee559283-0e4d-4aa2-b97e-2df943dd40af" />
 
 
 
 Power Bi- Expectativa de Vida 
 O dashboard apresenta dados sobre a expectativa de vida dos países.
+<img width="1357" height="715" alt="Captura de tela 2026-12-04 193420" src="https://github.com/user-attachments/assets/073e4bb3-3b8c-4934-845c-f7fbc1bf9102" />
+
+
+
+POWER BI gravação 
+Após os dashboards apresentados foi feita a gravação da tela para mostrar as visualizações. 
+
+
 <img width="980" height="515" alt="Captura de tela 2026-12-04 113935" src="https://github.com/user-attachments/assets/560848c6-6d0a-4fe4-9f55-58c4bff33802" />
 
