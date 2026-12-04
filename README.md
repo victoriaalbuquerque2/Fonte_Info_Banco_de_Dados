@@ -34,3 +34,7 @@ https://github.com/victoriaalbuquerque2/power-bi-antt/raw/refs/heads/main/operad
 
 <img width="1208" height="681" alt="image" src="https://github.com/user-attachments/assets/27b07e6e-5d7a-4bf3-9b38-525103a613a7" />
 https://github.com/victoriaalbuquerque2/Fonte_Info_Banco_de_Dados/blob/main/Danos%20Ambientais.pbix
+_
+_#Atividadde_Ice_Cream
+<img width="1652" height="757" alt="Captura de tela 2026-12-04 110759" src="https://github.com/user-attachments/assets/fd6b1c9f-27c6-4344-b989-f36048d1b4d1" />
+
