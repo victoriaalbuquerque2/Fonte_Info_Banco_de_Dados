@@ -52,3 +52,10 @@ Nessa atividade foi feito a conversão de dados, e então deixamos na mesma medi
 
 Nessa atividade foi feito a conversão de dados para "phyton" com os comandos pedidos, e em seguida com essas novas informações foi gerado um comando para fazer um novo gráfico de dispersão a partir do mesmo. 
 <img width="790" height="490" alt="Relação entre Temperatura e Receita" src="https://github.com/user-attachments/assets/17be483c-fc95-47b9-80eb-ad7820bfbbbc" />
+
+
+
+Power Bi- Expectativa de Vida 
+O dashboard apresenta dados sobre a expectativa de vida dos países.
+<img width="980" height="515" alt="Captura de tela 2026-12-04 113935" src="https://github.com/user-attachments/assets/560848c6-6d0a-4fe4-9f55-58c4bff33802" />
+
