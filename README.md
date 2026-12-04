@@ -47,7 +47,6 @@ Nessa atividade foi feito a conversão de dados, e então deixamos na mesma medi
 
 
 
-
 #Atividade-Ice-Cream-II
 
 
