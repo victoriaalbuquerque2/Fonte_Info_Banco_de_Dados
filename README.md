@@ -30,7 +30,7 @@ https://github.com/victoriaalbuquerque2/power-bi-antt/raw/refs/heads/main/operad
 <img width="1600" height="547" alt="image" src="https://github.com/user-attachments/assets/426c2a09-b085-4e85-8a96-6ab267561dd0" />
 
 # Atividade_utilizando_fonte_de_dados_com_foco_em_danos_ambientais
-
+A partir dos dados coletados referente aos danos ambientais, utilizando os dados abertos de São Paulo, foi analisado no Power BI, e então foi feita a visualização visual desses dados.
 
 <img width="1208" height="681" alt="image" src="https://github.com/user-attachments/assets/27b07e6e-5d7a-4bf3-9b38-525103a613a7" />
 https://github.com/victoriaalbuquerque2/Fonte_Info_Banco_de_Dados/blob/main/Danos%20Ambientais.pbix
