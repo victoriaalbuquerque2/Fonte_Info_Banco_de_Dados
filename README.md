@@ -54,6 +54,13 @@ Nessa atividade foi feito a conversão de dados para "phyton" com os comandos pe
 <img width="790" height="490" alt="Relação entre Temperatura e Receita" src="https://github.com/user-attachments/assets/17be483c-fc95-47b9-80eb-ad7820bfbbbc" />
 
 
+Atividade PIM 
+Nessa atividade foi realizada a coleta de dados PIM,  e em seguida foi feito a divisão de dia, mês e ano com ajuda de fórmulas. Após essa etapa também foi feita a montagem desses dados 2 tabelas 
+
+
+<img width="1357" height="715" alt="Captura de tela 2026-12-04 193420" src="https://github.com/user-attachments/assets/073e4bb3-3b8c-4934-845c-f7fbc1bf9102" />
+
+
 
 Power Bi- Expectativa de Vida 
 O dashboard apresenta dados sobre a expectativa de vida dos países.
