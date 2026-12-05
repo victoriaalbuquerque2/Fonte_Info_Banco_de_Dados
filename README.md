@@ -80,6 +80,10 @@ O dashboard apresenta dados sobre a expectativa de vida dos países.
 POWER BI gravação 
 Após os dashboards apresentados foi feita a gravação da tela para mostrar as visualizações. 
 
-
 <img width="980" height="515" alt="Captura de tela 2026-12-04 113935" src="https://github.com/user-attachments/assets/560848c6-6d0a-4fe4-9f55-58c4bff33802" />
+
+
+CERTIFICADO CURSO BI 📜
+<img width="1056" height="737" alt="Captura de tela 2026-12-04 210812" src="https://github.com/user-attachments/assets/fc63bc01-7554-474e-a988-8f632233eeae" />
+
 
