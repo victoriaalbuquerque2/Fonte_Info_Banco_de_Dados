@@ -63,7 +63,9 @@ Nessa atividade foi realizada a coleta de dados PIM,  e em seguida foi feito a d
 
 POWER BI
 Atividade feita com três visualizações diferentes para analisar os dados colhidos da Pesquisa Industrial Mensal - Produção Física (PIM-PF), após eles serem tratados. 
+A parte foi final consistiu em perguntas sobre os dashboards apresentados
 <img width="1330" height="738" alt="Captura de tela 2026-12-04 202957" src="https://github.com/user-attachments/assets/ee559283-0e4d-4aa2-b97e-2df943dd40af" />
+<img width="1310" height="732" alt="Captura de tela 2026-12-04 205815" src="https://github.com/user-attachments/assets/737840ae-36ab-4919-8a72-4b36cfed64b1" />
 
 
 
